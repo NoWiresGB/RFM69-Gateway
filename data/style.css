@@ -23,6 +23,7 @@ table {
     width: 100%;
     box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.2);
     margin-bottom: 10px;
+    border-radius: 10px; /* Add this line to give rounded corners */
 }
 
 td, th {
